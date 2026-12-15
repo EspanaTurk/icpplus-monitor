@@ -6,11 +6,11 @@
       "procedure_name": "POLICIA-TOMA DE HUELLAS (EXPEDICION DE TARJETA)",
       "status": "error",
       "url": null,
-      "last_check": "2026-12-14T06:35:13+00:00",
+      "last_check": "2026-12-15T02:40:00+00:00",
       "logs": [
-        "[06:34:42] Opening ICPPLUS home page...",
-        "[06:34:53] Selecting province 'Barcelona'...",
-        "[06:35:13] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x607db151908a <unknown>\n#1 0x607db0d0c935 <unknown>\n#2 0x607db0d4ddd1 <unknown>\n#3 0x607db0d4dfc1 <unknown>\n#4 0x607db0d8c464 <unknown>\n#5 0x607db0d8aae3 <unknown>\n#6 0x607db0d8a3f1 <unknown>\n#7 0x607db0d44c27 <unknown>\n#8 0x607db0d43f3e <unknown>\n#9 0x607db0d44a11 <unknown>\n#10 0x607db14daa3c <unknown>\n#11 0x607db14d927b <unknown>\n#12 0x607db14c3f25 <unknown>\n#13 0x607db14d9eaa <unknown>\n#14 0x607db14ac3e9 <unknown>\n#15 0x607db1502758 <unknown>\n#16 0x607db15028f5 <unknown>\n#17 0x607db1517922 <unknown>\n#18 0x74e4d80abdeb <unknown>\n#19 0x74e4d813f4dc <unknown>\n"
+        "[02:39:26] Opening ICPPLUS home page...",
+        "[02:39:40] Selecting province 'Barcelona'...",
+        "[02:40:00] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x59cfb9c6508a <unknown>\n#1 0x59cfb9458935 <unknown>\n#2 0x59cfb9499dd1 <unknown>\n#3 0x59cfb9499fc1 <unknown>\n#4 0x59cfb94d8464 <unknown>\n#5 0x59cfb94d6ae3 <unknown>\n#6 0x59cfb94d63f1 <unknown>\n#7 0x59cfb9490c27 <unknown>\n#8 0x59cfb948ff3e <unknown>\n#9 0x59cfb9490a11 <unknown>\n#10 0x59cfb9c26a3c <unknown>\n#11 0x59cfb9c2527b <unknown>\n#12 0x59cfb9c0ff25 <unknown>\n#13 0x59cfb9c25eaa <unknown>\n#14 0x59cfb9bf83e9 <unknown>\n#15 0x59cfb9c4e758 <unknown>\n#16 0x59cfb9c4e8f5 <unknown>\n#17 0x59cfb9c63922 <unknown>\n#18 0x733ca9eabdeb <unknown>\n#19 0x733ca9f3f4dc <unknown>\n"
       ]
     },
     "client2": {
@@ -19,13 +19,13 @@
       "procedure_name": "POLICIA-TOMA DE HUELLAS (EXPEDICION DE TARJETA)",
       "status": "error",
       "url": null,
-      "last_check": "2026-12-14T06:35:48+00:00",
+      "last_check": "2026-12-15T02:40:35+00:00",
       "logs": [
-        "[06:35:16] Opening ICPPLUS home page...",
-        "[06:35:28] Selecting province 'Barcelona'...",
-        "[06:35:48] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x6271c18a708a <unknown>\n#1 0x6271c109a935 <unknown>\n#2 0x6271c10dbdd1 <unknown>\n#3 0x6271c10dbfc1 <unknown>\n#4 0x6271c111a464 <unknown>\n#5 0x6271c1118ae3 <unknown>\n#6 0x6271c11183f1 <unknown>\n#7 0x6271c10d2c27 <unknown>\n#8 0x6271c10d1f3e <unknown>\n#9 0x6271c10d2a11 <unknown>\n#10 0x6271c1868a3c <unknown>\n#11 0x6271c186727b <unknown>\n#12 0x6271c1851f25 <unknown>\n#13 0x6271c1867eaa <unknown>\n#14 0x6271c183a3e9 <unknown>\n#15 0x6271c1890758 <unknown>\n#16 0x6271c18908f5 <unknown>\n#17 0x6271c18a5922 <unknown>\n#18 0x738d9b0abdeb <unknown>\n#19 0x738d9b13f4dc <unknown>\n"
+        "[02:40:02] Opening ICPPLUS home page...",
+        "[02:40:15] Selecting province 'Barcelona'...",
+        "[02:40:35] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x642afcb1308a <unknown>\n#1 0x642afc306935 <unknown>\n#2 0x642afc347dd1 <unknown>\n#3 0x642afc347fc1 <unknown>\n#4 0x642afc386464 <unknown>\n#5 0x642afc384ae3 <unknown>\n#6 0x642afc3843f1 <unknown>\n#7 0x642afc33ec27 <unknown>\n#8 0x642afc33df3e <unknown>\n#9 0x642afc33ea11 <unknown>\n#10 0x642afcad4a3c <unknown>\n#11 0x642afcad327b <unknown>\n#12 0x642afcabdf25 <unknown>\n#13 0x642afcad3eaa <unknown>\n#14 0x642afcaa63e9 <unknown>\n#15 0x642afcafc758 <unknown>\n#16 0x642afcafc8f5 <unknown>\n#17 0x642afcb11922 <unknown>\n#18 0x772e380abdeb <unknown>\n#19 0x772e3813f4dc <unknown>\n"
       ]
     }
   },
-  "last_run": "2026-12-14T06:35:50+00:00"
+  "last_run": "2026-12-15T02:40:37+00:00"
 }
