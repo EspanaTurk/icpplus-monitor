@@ -6,10 +6,11 @@
       "procedure_name": "POLICIA-TOMA DE HUELLAS (EXPEDICION DE TARJETA)",
       "status": "error",
       "url": null,
-      "last_check": "2026-12-19T12:53:49+00:00",
+      "last_check": "2026-12-19T17:23:57+00:00",
       "logs": [
-        "[12:52:49] Opening ICPPLUS home page...",
-        "[12:53:49] Browser/WebDriver error: Message: timeout: Timed out receiving message from renderer: -0.001\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x55d37b3eaeaa <unknown>\n#1 0x55d37ac2eb15 <unknown>\n#2 0x55d37ac1e75d <unknown>\n#3 0x55d37ac1e4ce <unknown>\n#4 0x55d37ac1ca6b <unknown>\n#5 0x55d37ac1cfef <unknown>\n#6 0x55d37ac288c6 <unknown>\n#7 0x55d37ac39b30 <unknown>\n#8 0x55d37ac1d927 <unknown>\n#9 0x55d37ac1d648 <unknown>\n#10 0x55d37ac399fd <unknown>\n#11 0x55d37acac23e <unknown>\n#12 0x55d37ac67ec7 <unknown>\n#13 0x55d37ac671df <unknown>\n#14 0x55d37ac67cb1 <unknown>\n#15 0x55d37b3a547c <unknown>\n#16 0x55d37b3ad5fb <unknown>\n#17 0x55d37b396968 <unknown>\n#18 0x55d37b3ae22e <unknown>\n#19 0x55d37b37e8e9 <unknown>\n#20 0x55d37b3d5758 <unknown>\n#21 0x55d37b3d58f9 <unknown>\n#22 0x55d37b3e953e <unknown>\n#23 0x7f09bd6abf2b <unknown>\n#24 0x7f09bd73f65c <unknown>\n"
+        "[17:23:23] Opening ICPPLUS home page...",
+        "[17:23:37] Selecting province 'Barcelona'...",
+        "[17:23:57] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x55c978f18eaa <unknown>\n#1 0x55c97875cb15 <unknown>\n#2 0x55c97879f141 <unknown>\n#3 0x55c97879f341 <unknown>\n#4 0x55c9787dc474 <unknown>\n#5 0x55c9787daae3 <unknown>\n#6 0x55c9787da2f9 <unknown>\n#7 0x55c978795ec7 <unknown>\n#8 0x55c9787951df <unknown>\n#9 0x55c978795cb1 <unknown>\n#10 0x55c978ed347c <unknown>\n#11 0x55c978edb5fb <unknown>\n#12 0x55c978ec4968 <unknown>\n#13 0x55c978edc22e <unknown>\n#14 0x55c978eac8e9 <unknown>\n#15 0x55c978f03758 <unknown>\n#16 0x55c978f038f9 <unknown>\n#17 0x55c978f1753e <unknown>\n#18 0x7fa7e0eabf2b <unknown>\n#19 0x7fa7e0f3f65c <unknown>\n"
       ]
     },
     "client2": {
@@ -18,12 +19,13 @@
       "procedure_name": "POLICIA-TOMA DE HUELLAS (EXPEDICION DE TARJETA)",
       "status": "error",
       "url": null,
-      "last_check": "2026-12-19T12:54:51+00:00",
+      "last_check": "2026-12-19T17:24:31+00:00",
       "logs": [
-        "[12:53:51] Opening ICPPLUS home page...",
-        "[12:54:51] Browser/WebDriver error: Message: timeout: Timed out receiving message from renderer: -0.001\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x5594b6cc5eaa <unknown>\n#1 0x5594b6509b15 <unknown>\n#2 0x5594b64f975d <unknown>\n#3 0x5594b64f94ce <unknown>\n#4 0x5594b64f7a6b <unknown>\n#5 0x5594b64f7fef <unknown>\n#6 0x5594b65038c6 <unknown>\n#7 0x5594b6514b30 <unknown>\n#8 0x5594b64f8927 <unknown>\n#9 0x5594b64f8648 <unknown>\n#10 0x5594b65149fd <unknown>\n#11 0x5594b658723e <unknown>\n#12 0x5594b6542ec7 <unknown>\n#13 0x5594b65421df <unknown>\n#14 0x5594b6542cb1 <unknown>\n#15 0x5594b6c8047c <unknown>\n#16 0x5594b6c885fb <unknown>\n#17 0x5594b6c71968 <unknown>\n#18 0x5594b6c8922e <unknown>\n#19 0x5594b6c598e9 <unknown>\n#20 0x5594b6cb0758 <unknown>\n#21 0x5594b6cb08f9 <unknown>\n#22 0x5594b6cc453e <unknown>\n#23 0x7f85306abf2b <unknown>\n#24 0x7f853073f65c <unknown>\n"
+        "[17:23:59] Opening ICPPLUS home page...",
+        "[17:24:11] Selecting province 'Barcelona'...",
+        "[17:24:31] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x5562f1788eaa <unknown>\n#1 0x5562f0fccb15 <unknown>\n#2 0x5562f100f141 <unknown>\n#3 0x5562f100f341 <unknown>\n#4 0x5562f104c474 <unknown>\n#5 0x5562f104aae3 <unknown>\n#6 0x5562f104a2f9 <unknown>\n#7 0x5562f1005ec7 <unknown>\n#8 0x5562f10051df <unknown>\n#9 0x5562f1005cb1 <unknown>\n#10 0x5562f174347c <unknown>\n#11 0x5562f174b5fb <unknown>\n#12 0x5562f1734968 <unknown>\n#13 0x5562f174c22e <unknown>\n#14 0x5562f171c8e9 <unknown>\n#15 0x5562f1773758 <unknown>\n#16 0x5562f17738f9 <unknown>\n#17 0x5562f178753e <unknown>\n#18 0x7f8eaa2abf2b <unknown>\n#19 0x7f8eaa33f65c <unknown>\n"
       ]
     }
   },
-  "last_run": "2026-12-19T12:54:53+00:00"
+  "last_run": "2026-12-19T17:24:33+00:00"
 }
